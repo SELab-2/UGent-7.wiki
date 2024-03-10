@@ -20,10 +20,10 @@ _For the use cases that follow, we assume the user has already succesfully logge
 
 ### Professor wants to create a course
 
-2. Professor lands on the dashboard
-3. Professor clicks on the "create a course" button
-4. Professor fills out necessary course fields
-5. Professor submits the form
+1. Professor lands on the dashboard
+2. Professor clicks on the "create a course" button
+3. Professor fills out necessary course fields
+4. Professor submits the form
 
 ### Professor wants a summary of submissions for a project
 
