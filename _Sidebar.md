@@ -2,6 +2,6 @@
 
 # Technologies
 
-# Development, testing and deployment
+# Setup and deployment
 
 # Use cases
