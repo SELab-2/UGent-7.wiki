@@ -36,6 +36,14 @@ _For the use cases that follow, we assume the user has already succesfully logge
 2. Student selects a course
 3. Student can see the most recent submissions for this course
 
+### Student wants to join a group
+
+1. Student lands on the dashboard
+2. Student selects a course
+3. Student selects a project
+4. Student gets an overview of the available groups
+5. Student selects the group they want to join
+
 ## Professor use cases
 
 ### Professor wants to create a course
