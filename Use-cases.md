@@ -89,3 +89,9 @@ _For the use cases that follow, we assume the user has already succesfully logge
 
 ## Admin use cases
 
+### Admin wants to manage roles
+
+1. Admin lands on the dashboard
+2. Admin selects (or searches) the name of a specific user
+3. Admin changes the role of this user
+
