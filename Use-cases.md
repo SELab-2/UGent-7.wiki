@@ -25,10 +25,16 @@ _For the use cases that follow, we assume the user has already succesfully logge
 ### Student wants to upload a submission
 
 1. Student lands on the dashboard
-2. Student selects a course
+2. Student selects  a course
 3. Student selects a project from the information page about this course
 4. Student clicks on the "Upload a submission" button
 5. Student selects files and clicks on the "Submit" button
+
+### Student wants to see recent submissions for a course
+
+1. Student lands on the dashboard
+2. Student selects a course
+3. Student can see the most recent submissions for this course
 
 ## Professor use cases
 
