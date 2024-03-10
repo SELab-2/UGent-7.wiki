@@ -16,6 +16,12 @@ _For the use cases that follow, we assume the user has already succesfully logge
 
 ## Student use cases
 
+### Student wants to access information regarding a specific course
+
+1. Student lands on the dashboard
+2. Student selects a course
+3. Student lands on the information page about this course
+
 ## Professor use cases
 
 ### Professor wants to create a course
