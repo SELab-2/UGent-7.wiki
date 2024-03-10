@@ -12,7 +12,7 @@ These use cases serve as a foundation for the development and implementation of 
 4. User logs in using CAS
 5. User gets redirected to the application dashboard
 
-_For the use cases that follow, we assume the user has already succesfully been logged in_
+_For the use cases that follow, we assume the user has already succesfully logged in_
 
 ## Student use cases
 
