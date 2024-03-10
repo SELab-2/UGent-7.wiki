@@ -32,6 +32,22 @@ _For the use cases that follow, we assume the user has already succesfully logge
 3. Professor selects a project under the selected course
 4. Professor sees an overview of submissions for the selected project
 
+### Professor wants to manage basic submission tests for a project
+
+1. Professor lands on the dashboard
+2. Professor selects (or searches) a course
+3. Professor selects a project under the selected course
+4. Professor clicks on the "Edit Project" button
+5. Professor lands on the "Edit Project" interface
+6. Professor changes the basic tests
+
+### Professor wants to change visibility of a project
+
+1. Professor lands on the dashboard
+2. Professor selects (or searches) a course
+3. Professor selects a project under the selected course
+4. Professor toggles the visibility of the selected project
+
 ### Professor wants to manage assistants
 
 1. Professor lands on the dashboard
@@ -43,3 +59,4 @@ _For the use cases that follow, we assume the user has already succesfully logge
 ## Assistant use cases
 
 ## Admin use cases
+
