@@ -6,6 +6,11 @@
 
 # Use cases
 
+- [Student use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#student-use-cases)
+- [Professor use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#professor-use-cases)
+- [Assistant use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#assistant-use-cases)
+- [Admin use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#admin-use-cases)
+
 # Technologies
 
 - [Backend](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#backend)
