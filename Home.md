@@ -19,7 +19,7 @@ The overarching goal of Ypovoli is to streamline the process of task and project
 | **Contributor**  | **Role**                   |
 |------------------|----------------------------|
 | Lander Maes      | Team Lead                  |
-| Ewout Verlinde   | Teach Lead                 |
+| Ewout Verlinde   | Tech Lead                 |
 | Francis Vauterin | Sysadmin                   |
 | Tybo Verslype    | Customer Relations Officer |
 | Vincent Vallaeys | Backend Lead               |
