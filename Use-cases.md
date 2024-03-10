@@ -56,6 +56,15 @@ _For the use cases that follow, we assume the user has already succesfully logge
    - Professor clicks on the "add" button, a pop-up appears with a search input for adding assistants
    - Professor clicks on the "remove" button to remove assistants from the list
 
+### Professor wants to download submissions for a project
+
+1. Professor lands on the dashboard
+2. Professor selects (or searches) a course
+3. Professor selects a project under the selected course
+4. Professor has the option to either:
+   - Download all the submissions for the project
+   - Download a single submission
+
 ## Assistant use cases
 
 ## Admin use cases
