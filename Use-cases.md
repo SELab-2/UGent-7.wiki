@@ -95,6 +95,8 @@ _For the use cases that follow, we assume the user has already succesfully logge
 
 ## Assistant use cases
 
+These use cases overlap with those of professors, minus some professor-specific capabilities such as creating a course or managing assistants of a course.
+
 ## Admin use cases
 
 ### Admin wants to manage roles
