@@ -91,7 +91,7 @@ _For the use cases that follow, we assume the user has already succesfully logge
 3. Professor selects a project under the selected course
 4. Professor has the option to either:
    - Download all the submissions for the project
-   - Download a single submission
+   - Download a single submission, given a group
 
 ## Assistant use cases
 
