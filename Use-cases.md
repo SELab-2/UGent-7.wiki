@@ -37,8 +37,8 @@ _For the use cases that follow, we assume the user has already succesfully been 
 1. Professor lands on the dashboard
 2. Professor selects (or searches) a course
 3. Professor sees a list of assistants for the selected course
-   4. Professor clicks on the "add" button, a pop-up appears with a search input for adding assistants
-   4. Professor clicks on the "remove" button to remove assistants from the list
+   - Professor clicks on the "add" button, a pop-up appears with a search input for adding assistants
+   - Professor clicks on the "remove" button to remove assistants from the list
 
 ## Assistant use cases
 
