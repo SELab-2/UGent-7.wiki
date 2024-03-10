@@ -22,6 +22,12 @@ _For the use cases that follow, we assume the user has already succesfully logge
 2. Student selects a course
 3. Student lands on the information page about this course
 
+### Student wants to upload a submission
+
+1. Student lands on the dashboard
+2. Student selects a course
+3. Student selects a project from the information page about this course
+
 ## Professor use cases
 
 ### Professor wants to create a course
