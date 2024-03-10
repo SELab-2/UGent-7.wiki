@@ -10,7 +10,7 @@ The overarching goal of Ypovoli is to streamline the process of task and project
 
 - Provide a centralized submission platform accessible to all students and faculty members at Ghent University.
 - Simplify the submission process for tasks and projects across various programs.
-- Incorporate the most advantageous features from existing platforms to offer a superior user experience.
+- Incorporate the most advantageous features from existing platforms such as Ufora and Dodona to offer a superior user experience.
 - Enhance communication and collaboration between students and instructors.
 - Ensure compatibility and seamless integration with existing university systems and workflows.
 
