@@ -27,6 +27,8 @@ _For the use cases that follow, we assume the user has already succesfully logge
 1. Student lands on the dashboard
 2. Student selects a course
 3. Student selects a project from the information page about this course
+4. Student clicks on the "Upload a submission" button
+5. Student selects files and clicks on the "Submit" button
 
 ## Professor use cases
 
