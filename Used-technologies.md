@@ -11,4 +11,10 @@
 
 # Containerization and deployment
 
-Our application stacks are containerized using Docker. More information about its configuration will follow later.
+Our application stacks are containerized using Docker. We're making use of 6 containers.
+- **Nginx**: Reverse Proxy that redirects the requests to either the backend or frontend container.
+- **Backend**: The container running django by making use of gunicorn.
+- **Frontend**: After building the frontend we're using another nginx container to serve the frontend to any requests coming in.
+- **Postgres**: Our database.
+- **Redis**: In memory data store.
+- **Celery**: Allows us to run tasks from django in the background.
