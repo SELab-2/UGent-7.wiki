@@ -24,6 +24,6 @@ The overarching goal of Ypovoli is to streamline the process of task and project
 | Tybo Verslype    | Customer Relations Officer |
 | Vincent Vallaeys | Backend Lead               |
 | Bram Meir        | Database Admin             |
-| Brent Silkyn     | Test Lead                  |
+| Brent Sylkin     | Test Lead                  |
 
 These roles are just an indiciation of the primary responsibilities of each person. Although each team member has been assigned a particular role, it's worth noting that these roles often intersect. Everyone works closely together, collaborating equally to the finished product.
