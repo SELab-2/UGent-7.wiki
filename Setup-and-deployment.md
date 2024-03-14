@@ -32,6 +32,7 @@ The `development.sh` script accepts three optional arguments:
 - **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
 - **b**: Follows the logs of the backend container.
 - **f**: Follows the logs of the frontend container.
+- **t**: Runs all the backend tests.
 
 These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of the backend container is displayed.
 
