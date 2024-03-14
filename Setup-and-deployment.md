@@ -1,11 +1,11 @@
-We provide two Docker stacks: a development stack and a production stack.
+We provide three Docker stacks: a development stack, a testing stack and a production stack.
 
 # Prerequisites
 
 ## Required
 
 - **Docker-compose**: Both Docker stacks utilize a `.yml` file to organize components.
-- **Bash**: The development Docker stack includes a bash script. If you're on Windows, you'll need WSL to execute it.
+- **Bash**: The development and testing Docker stack include a bash script. If you're on Windows, you'll need WSL to execute it.
 
 ## Optional
 
@@ -32,7 +32,6 @@ The `development.sh` script accepts three optional arguments:
 - **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
 - **b**: Follows the logs of the backend container.
 - **f**: Follows the logs of the frontend container.
-- **t**: Runs all the backend tests.
 
 These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of the backend container is displayed.
 
@@ -42,6 +41,21 @@ Access to the deployed application is as follows:
 
 - **Frontend**: Accessible at `https://localhost`.
 - **Backend**: Accessible at `https://localhost/api`.
+
+# Testing
+
+The testing Docker stack mirrors the development stack with one notable difference: the nginx container doesn't bind ports 80, 443, and 8080; instead, it exposes them.
+
+## Setup
+
+1. Execute the testing.sh script. It follows the same steps as the developer script, with the exception of step 4.
+
+The `testing.sh` script accepts three optional arguments:
+- **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
+- **b**: Executes backend tests.
+- **f**: Executes frontend tests.
+
+These arguments can be combined. If both `-b` and `-f` are provided, it runs tests for both the frontend and backend. If neither is given, no tests will be run and the script will terminate.
 
 # Production
 
