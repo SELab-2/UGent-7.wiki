@@ -11,7 +11,7 @@
 - [Assistant use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#assistant-use-cases)
 - [Admin use cases](https://github.com/SELab-2/UGent-7/wiki/Use-cases#admin-use-cases)
 
-# Technologies
+# Documentation
 
 - [Backend](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#backend)
 - [Frontend](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#frontend)
