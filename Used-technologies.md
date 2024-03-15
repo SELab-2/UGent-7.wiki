@@ -3,6 +3,10 @@
 - **Django with DRF (Django Rest Framework)**: Django, a high-level Python web framework, along with DRF to construct our RESTful API, following Django and DRF conventions. We used Django version 5 and utilized Python 3.11 for development.
 - **Postgres Database**: We opted for Postgres as our database system due to its seamless integration with Django and relational capabilities.
 
+## Documentation
+
+Our REST API follows the OpenAPI specification version 3.11. A schema is generated automatically using Swagger and can be found at `/api/swagger`.
+
 # Frontend
 
 - **Vue.js**: Our single-page application is developed using Vue.js, a progressive JavaScript framework known for its simplicity and flexibility in building interactive user interfaces.
