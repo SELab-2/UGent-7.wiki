@@ -13,9 +13,9 @@
 
 # Documentation
 
-- [Backend](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#backend)
-- [Frontend](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#frontend)
-- [Deployment](https://github.com/SELab-2/UGent-7/wiki/Used-technologies#containerization-and-deployment)
+- [Backend](https://github.com/SELab-2/UGent-7/wiki/Documentation#backend)
+- [Frontend](https://github.com/SELab-2/UGent-7/wiki/Documentation#frontend)
+- [Deployment](https://github.com/SELab-2/UGent-7/wiki/Documentation#containerization-and-deployment)
 
 # Setup and deployment
 
