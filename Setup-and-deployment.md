@@ -21,7 +21,7 @@ The development and production Docker stacks differ in several aspects:
 ## Setup
 
 1. Run the `development.sh` script:
-    1. If the environment file, `.env`, doesn't exist, it will copy the development environment file, `.dev.env`, and prompt for a secret key used by Django.
+    1. If the environment file, `.env`, doesn't exist, it will copy the development environment file, `.dev.env`.
     2. It will then generate self-signed SSL certificates if they don't exist.
     3. Next, it will start all Docker containers.
     4. Finally, it will display the output of the desired container.
@@ -33,7 +33,7 @@ The `development.sh` script accepts three optional arguments:
 - **b**: Follows the logs of the backend container.
 - **f**: Follows the logs of the frontend container.
 
-These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of the backend container is displayed.
+These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of the frontend container is displayed.
 
 ## Access
 
