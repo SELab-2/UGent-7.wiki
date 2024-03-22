@@ -20,5 +20,6 @@
 # Setup and deployment
 
 - [Development](https://github.com/SELab-2/UGent-7/wiki/Setup-and-deployment#development)
+- [Testing](https://github.com/SELab-2/UGent-7/wiki/Setup-and-deployment#testing)
 - [Production](https://github.com/SELab-2/UGent-7/wiki/Setup-and-deployment#production)
 
