@@ -33,7 +33,7 @@ The `development.sh` script accepts three optional arguments:
 - **b**: Follows the logs of the backend container.
 - **f**: Follows the logs of the frontend container.
 
-These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of the frontend container is displayed.
+These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of both the backend and frontend container is displayed.
 
 ## Access
 
