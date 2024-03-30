@@ -55,7 +55,7 @@ The `testing.sh` script accepts three optional arguments:
 - **b**: Executes backend tests.
 - **f**: Executes frontend tests.
 
-These arguments can be combined. If both `-b` and `-f` are provided, it runs tests for both the frontend and backend. If neither is given, no tests will be run and the script will terminate.
+These arguments can be combined. If both `-b` and `-f` are provided, it runs tests for both the frontend and backend. If neither is given, both the backend and frontend tests will be run.
 
 # Production
 
