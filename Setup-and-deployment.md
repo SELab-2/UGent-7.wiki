@@ -28,10 +28,11 @@ The development and production Docker stacks differ in several aspects:
 
 To stop and remove all containers, press `CTRL + C`.
 
-The `development.sh` script accepts three optional arguments:
+The `development.sh` script accepts four optional arguments:
 - **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
 - **b**: Follows the logs of the backend container.
 - **f**: Follows the logs of the frontend container.
+- **d**: Give what size of fixtures you want to load, accepting small, medium or large.
 
 These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of both the backend and frontend container is displayed.
 
@@ -50,7 +51,7 @@ The testing Docker stack mirrors the development stack with one notable differen
 
 1. Execute the testing.sh script. It follows the same steps as the developer script, with the exception of step 4. After executing the given tests it will delete all created images. This behaviour can be changed with the `-k` flag.
 
-The `testing.sh` script accepts three optional arguments:
+The `testing.sh` script accepts four optional arguments:
 - **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
 - **b**: Executes backend tests.
 - **f**: Executes frontend tests.
