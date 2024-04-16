@@ -20,21 +20,27 @@ The development and production Docker stacks differ in several aspects:
 
 ## Setup
 
-1. Run the `development.sh` script:
-    1. If the environment file, `.env`, doesn't exist, it will copy the development environment file, `.dev.env`.
-    2. It will then generate self-signed SSL certificates if they don't exist.
-    3. Next, it will start all Docker containers.
-    4. Finally, it will display the output of the desired container.
+The development.sh script serves as your primary interface to the project. There's no need to directly modify the .env file or execute Docker commands, as everything is managed through optional flags when running development.sh.
 
-To stop and remove all containers, press `CTRL + C`.
+The typical workflow is as follows:
 
-The `development.sh` script accepts four optional arguments:
-- **c**: Performs a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
-- **b**: Follows the logs of the backend container.
-- **f**: Follows the logs of the frontend container.
-- **d**: Give what size of fixtures you want to load, accepting small, medium or large.
+1. If the environment file, `.env`, doesn't exist, it will copy the development environment file, `.dev.env`.
+2. It then generates self-signed SSL certificates if they don't exist.
+3. Next, it will start the required Docker containers.
+4. Depending on the flags provided, it executes different tasks
+    1. Display the output of the desired container.
+    2. Refresh pre-generated data.
 
-These arguments can be combined. If both `-b` and `-f` are provided, it will output the logs of both containers. If neither is given, the output of both the backend and frontend container is displayed.
+The `development.sh` script supports five optional arguments:
+- **c**: Perform a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
+- **b**: Follow the logs of the backend container.
+- **f**: Follow the logs of the frontend container.
+- **d**: Specifies the size of pre-generated data to load: '', small, medium, large. If any option besides '' is selected, the database is cleared first. It's advisable to set -d to '' after an initial run with this flag to avoid seeding the database repeatedly, saving significant time.
+- **s**: Regenerates all data. _This operation can and will be time-consuming_. Only resort to it when absolutely necessary.
+
+These arguments can be combined according to the following logic:
+- If -s is used, only -c is 
+- If both -b and -f are specified, or neither is, the output of both backend and frontend containers is displayed.
 
 ## Access
 
