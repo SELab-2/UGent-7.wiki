@@ -35,11 +35,11 @@ The `development.sh` script supports five optional arguments:
 - **c**: Perform a clean build instead of starting preexisting images. Use this option if Docker encounters an error.
 - **b**: Follow the logs of the backend container.
 - **f**: Follow the logs of the frontend container.
-- **d**: Specifies the size of pre-generated data to load: '', small, medium, large. If any option besides '' is selected, the database is cleared first. It's advisable to set -d to '' after an initial run with this flag to avoid seeding the database repeatedly, saving significant time.
+- **d**: Specifies the size of pre-generated data to load in: small, medium, large. The database is cleared first.
 - **s**: Regenerates all data. _This operation can and will be time-consuming_. Only resort to it when absolutely necessary.
 
 These arguments can be combined according to the following logic:
-- If -s is used, only -c is 
+- If -s is used, only -c is relevant
 - If both -b and -f are specified, or neither is, the output of both backend and frontend containers is displayed.
 
 ## Access
