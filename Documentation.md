@@ -17,6 +17,18 @@ Authentication is done through the UGent CAS service. The authentication endpoin
     - **PrimeVue, PrimeFlex and PrimeIcons**: we leveraged notable packages from PrimeTek, to integrate customizable and feature-rich UI components.
 - **Vite**: For an efficient development workflow, we recommend using Vite, offering a fast development server with HMR support.
 
+# Testing
+
+Both backend and frontend needed testing, to track bugs for whenever code was edited later on.
+
+## Backend
+
+We've made use of the django testing features using the manage.py file (look at the deployment rubric if you long to execute the tests yourself). The tests are organized in a *tests* file for every django app separately and their names start with **test**, as mandated by django.
+
+## Frontend
+
+We've made use of 2 different packages this time. One is called vitest, perfect when working with vite. The other is called cypress, a well maintained package that can test apps directly in the browser. Creating tests is easy and can be debugged visually, as said on the official website, which honestly greatly improves efficiency.
+
 # Containerization and deployment
 
 Our application stacks are containerized using Docker. We're making use of 6 containers.
