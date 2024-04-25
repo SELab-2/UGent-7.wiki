@@ -19,7 +19,7 @@ Authentication is done through the UGent CAS service. The authentication endpoin
 
 # Testing
 
-Both backend and frontend needed testing, to track bugs for whenever code was edited later on.
+Both backend and frontend contain tests, to track bugs for whenever code was edited later on.
 
 ## Backend
 
