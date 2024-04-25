@@ -15,6 +15,7 @@
 
 - [Backend](https://github.com/SELab-2/UGent-7/wiki/Documentation#backend)
 - [Frontend](https://github.com/SELab-2/UGent-7/wiki/Documentation#frontend)
+- [Testing](https://github.com/SELab-2/UGent-7/wiki/Documentation#testing)
 - [Deployment](https://github.com/SELab-2/UGent-7/wiki/Documentation#containerization-and-deployment)
 
 # [Setup and deployment](https://github.com/SELab-2/UGent-7/wiki/Setup-and-deployment)
