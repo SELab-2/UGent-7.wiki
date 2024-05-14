@@ -65,6 +65,10 @@ The `testing.sh` script accepts four optional arguments:
 
 These arguments can be combined. If both `-b` and `-f` are provided, it runs tests for both the frontend and backend. If neither is given, both the backend and frontend tests will be run.
 
+The script has default behaviors for image handling. Initially, it searches for existing images to use, creating new ones only if none are found. Additionally, after tests are completed, it automatically removes all images. This means that, if no flag are given, each time the script runs, it builds new images.
+However, when you use the `-k` flag, the script doesn't remove the images at the end of the process. This results in faster startup times because the existing images are reused, avoiding the need for rebuilding. If you used the `-k` flag in the previous run of the script, it will automatically utilize the preexisting images.
+However, if you want to ensure that all images are rebuilt, regardless of whether the `-k` flag was used in the previous run, you can use the `-c` flag.
+
 # Production
 
 ## Setup
