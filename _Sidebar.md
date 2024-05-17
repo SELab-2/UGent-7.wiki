@@ -17,7 +17,6 @@
 - [Frontend](https://github.com/SELab-2/UGent-7/wiki/Documentation#frontend)
 - [Testing](https://github.com/SELab-2/UGent-7/wiki/Documentation#testing)
 - [Deployment](https://github.com/SELab-2/UGent-7/wiki/Documentation#containerization-and-deployment)
-- [ER diagram](https://github.com/SELab-2/UGent-7/wiki/Documentation#er-diagram)
 
 # [Setup and deployment](https://github.com/SELab-2/UGent-7/wiki/Setup-and-deployment)
 
