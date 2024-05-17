@@ -7,8 +7,8 @@
 
 Our REST API follows the OpenAPI specification version 3.11. A schema is generated automatically using Swagger and can be found at `/api/swagger`.
 
-## ER diagram
-
+## ER diagram database
+![Database ER diagram (1)](https://github.com/SELab-2/UGent-7/assets/159529490/88d8aa76-90ea-4867-82b0-498febde278f)
 
 ## Authentication
 
