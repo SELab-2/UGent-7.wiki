@@ -7,6 +7,9 @@
 
 Our REST API follows the OpenAPI specification version 3.11. A schema is generated automatically using Swagger and can be found at `/api/swagger`.
 
+## ER diagram
+
+
 ## Authentication
 
 Authentication is done through the UGent CAS service. The authentication endpoint can be found at `/api/auth/cas/login`. Only when `DEBUG=true` is set in the environment file, the authentication procedure redirects to an endpoint that gives back obtained JWT tokens and the CAS attributes of the authenticated user.
